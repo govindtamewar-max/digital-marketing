@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Govind Tamewar — SEO & Digital Publishing Professional based in Pune, Maharashtra. Skilled in keyword research, on-page SEO, WordPress publishing, content operations, and analytics.">
+<meta name="author" content="Govind Tamewar">
+<meta property="og:title" content="Govind Tamewar — SEO & Digital Publishing">
+<meta property="og:description" content="SEO-focused publishing and content operations. Helping brands improve search visibility, content performance, and organic growth.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://govindtamewar-max.github.io/govind-tamewar">
+<title>Govind Tamewar — SEO & Digital Publishing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #fafaf8;
+  --bg-2: #f4f3ef;
+  --bg-card: #ffffff;
+  --text: #18181a;
+  --text-2: #3a3a40;
+  --text-muted: #5a5a68;
+  --text-faint: #9d9da8;
+  --accent: #1a4480;
+  --accent-light: #e8eef7;
+  --accent-mid: #4a72b0;
+  --border: #e4e4e8;
+  --border-2: #d0d0d8;
+  --green: #1a7a4a;
+  --green-bg: #eaf5ee;
+  --shadow-sm: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow: 0 4px 12px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.08), 0 2px 8px rgba(0,0,0,0.04);
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-body: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", monospace;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --t: 0.18s ease;
+  --max: 1020px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--border-2); border-radius: 3px; }
+
+/* ─ NAV ─ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(250,250,248,0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  height: 58px;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2rem;
+}
+.nav-name {
+  font-family: var(--font-body);
+  font-weight: 600; font-size: 0.92rem;
+  color: var(--text); text-decoration: none;
+  letter-spacing: -0.01em;
+}
+.nav-links { display: flex; gap: 0; list-style: none; }
+.nav-links a {
+  font-size: 0.85rem; color: var(--text-muted);
+  text-decoration: none; padding: 0.3rem 0.8rem;
+  border-radius: 6px; transition: all var(--t);
+}
+.nav-links a:hover { color: var(--text); background: var(--bg-2); }
+.nav-hire {
+  font-size: 0.82rem; font-weight: 500;
+  color: var(--accent) !important;
+  border: 1px solid rgba(26,68,128,0.2) !important;
+  background: var(--accent-light) !important;
+}
+.nav-hire:hover { background: #dce6f3 !important; }
+.hamburger { display: none; flex-direction: column; gap: 4px; cursor: pointer; padding: 6px; border-radius: 6px; }
+.hamburger span { width: 18px; height: 1.5px; background: var(--text-muted); border-radius: 2px; }
+
+/* ─ CONTAINER ─ */
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 2rem; }
+
+/* ─ HERO ─ */
+#hero {
+  padding: 124px 0 88px;
+  border-bottom: 1px solid var(--border);
+}
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 5rem; align-items: center;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.32rem 0.85rem;
+  background: var(--accent-light);
+  border: 1px solid rgba(26,68,128,0.18);
+  border-radius: 100px;
+  font-size: 0.74rem; font-weight: 500;
+  color: var(--accent); letter-spacing: 0.04em;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+}
+.hero-name {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 6.5vw, 5rem);
+  font-weight: 400; line-height: 1.0;
+  color: var(--text);
+  letter-spacing: -0.025em;
+  margin-bottom: 0.6rem;
+}
+.hero-title {
+  font-size: 1.15rem; font-weight: 400;
+  color: var(--accent); letter-spacing: 0.005em;
+  margin-bottom: 0.5rem;
+}
+.hero-location {
+  font-size: 0.82rem; color: var(--text-faint);
+  font-family: var(--font-mono);
+  margin-bottom: 1.75rem;
+}
+.hero-summary {
+  font-size: 1.05rem; color: var(--text-2);
+  line-height: 1.75; max-width: 530px;
+  margin-bottom: 2rem;
+  font-weight: 300;
+}
+.hero-summary strong { color: var(--text); font-weight: 500; }
+.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.75rem; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.65rem 1.3rem; border-radius: var(--radius);
+  font-family: var(--font-body); font-size: 0.86rem; font-weight: 500;
+  cursor: pointer; text-decoration: none;
+  transition: all var(--t); border: 1px solid transparent;
+  white-space: nowrap;
+}
+.btn-primary {
+  background: var(--accent); color: #fff;
+  border-color: var(--accent);
+}
+.btn-primary:hover { background: #153872; border-color: #153872; transform: translateY(-1px); box-shadow: var(--shadow); }
+.btn-outline {
+  background: transparent; color: var(--text-2);
+  border-color: var(--border-2);
+}
+.btn-outline:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.hero-stats {
+  display: flex; gap: 2.5rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border);
+}
+.hero-stat-num {
+  font-family: var(--font-display);
+  font-size: 1.75rem; color: var(--text);
+  line-height: 1;
+}
+.hero-stat-label { font-size: 0.75rem; color: var(--text-faint); margin-top: 0.25rem; }
+
+/* HERO CARD */
+.hero-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.85rem;
+  box-shadow: var(--shadow);
+}
+.hc-head {
+  display: flex; align-items: center; gap: 0.85rem;
+  margin-bottom: 1.35rem;
+  padding-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border);
+}
+.hc-avatar {
+  width: 46px; height: 46px;
+  background: var(--accent-light);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem; color: var(--accent);
+  font-style: italic; flex-shrink: 0;
+}
+.hc-name { font-size: 0.95rem; font-weight: 600; color: var(--text); }
+.hc-role { font-size: 0.75rem; color: var(--text-faint); margin-top: 0.1rem; }
+.hc-row {
+  display: flex; align-items: flex-start; gap: 0.65rem;
+  margin-bottom: 0.95rem;
+}
+.hc-row:last-child { margin-bottom: 0; }
+.hc-icon { font-size: 0.82rem; width: 20px; flex-shrink: 0; margin-top: 0.1rem; color: var(--text-faint); }
+.hc-label { font-size: 0.69rem; color: var(--text-faint); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.06em; }
+.hc-val { font-size: 0.85rem; color: var(--text-2); margin-top: 0.12rem; }
+.hc-val a { color: var(--accent); text-decoration: none; }
+.hc-val a:hover { text-decoration: underline; }
+
+/* ─ SECTIONS ─ */
+section { padding: 80px 0; border-bottom: 1px solid var(--border); }
+.sec-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--accent);
+  margin-bottom: 0.5rem;
+}
+.sec-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.2rem);
+  font-weight: 400; color: var(--text);
+  letter-spacing: -0.02em; line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+.sec-sub {
+  font-size: 0.94rem; color: var(--text-muted);
+  max-width: 490px; line-height: 1.65;
+}
+.sec-head { margin-bottom: 2.75rem; }
+
+/* ─ ABOUT ─ */
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: start; }
+.about-text p {
+  font-size: 0.97rem; color: var(--text-2);
+  line-height: 1.8; margin-bottom: 1rem; font-weight: 300;
+}
+.about-text p:last-child { margin-bottom: 0; }
+.about-text strong { color: var(--text); font-weight: 500; }
+.about-aside { display: flex; flex-direction: column; gap: 1.1rem; }
+.aside-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.6rem;
+}
+.aside-card-label {
+  font-family: var(--font-mono); font-size: 0.67rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-faint); margin-bottom: 0.85rem;
+}
+.tag-wrap { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.tag {
+  display: inline-block; padding: 0.22rem 0.65rem;
+  border: 1px solid var(--border); border-radius: 4px;
+  font-size: 0.73rem; color: var(--text-muted);
+  background: var(--bg-2);
+}
+.tag-blue {
+  border-color: rgba(26,68,128,0.18);
+  color: var(--accent); background: var(--accent-light);
+}
+
+/* ─ EXPERIENCE ─ */
+.exp-list { display: flex; flex-direction: column; gap: 1.35rem; }
+.exp-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.65rem 1.85rem;
+  transition: box-shadow var(--t), border-color var(--t);
+}
+.exp-card:hover { box-shadow: var(--shadow); border-color: var(--border-2); }
+.exp-card-top {
+  display: flex; align-items: flex-start;
+  justify-content: space-between; gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+.exp-company { font-size: 1rem; font-weight: 600; color: var(--text); margin-bottom: 0.2rem; }
+.exp-role { font-size: 0.86rem; color: var(--accent); margin-bottom: 0.15rem; font-weight: 500; }
+.exp-location { font-size: 0.74rem; color: var(--text-faint); font-family: var(--font-mono); }
+.exp-right { text-align: right; flex-shrink: 0; }
+.exp-period {
+  font-size: 0.74rem; color: var(--text-faint);
+  font-family: var(--font-mono); white-space: nowrap;
+}
+.exp-badge {
+  display: inline-block; margin-top: 0.4rem;
+  padding: 0.15rem 0.6rem;
+  background: var(--green-bg);
+  border: 1px solid rgba(26,122,74,0.18);
+  border-radius: 100px;
+  font-size: 0.64rem; font-weight: 500; color: var(--green);
+  font-family: var(--font-mono); letter-spacing: 0.04em;
+}
+.exp-points { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+.exp-points li {
+  font-size: 0.88rem; color: var(--text-2);
+  padding-left: 1.1rem; position: relative; line-height: 1.6;
+}
+.exp-points li::before {
+  content: "→"; position: absolute; left: 0;
+  color: var(--accent); font-size: 0.72rem; top: 0.18rem;
+}
+
+/* ─ SKILLS ─ */
+.skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.skill-group {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.35rem 1.6rem;
+}
+.skill-group-title {
+  font-family: var(--font-mono); font-size: 0.67rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--accent); margin-bottom: 1.1rem;
+}
+.skill-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0.48rem 0; border-bottom: 1px solid var(--border);
+  gap: 0.5rem;
+}
+.skill-item:last-child { border-bottom: none; padding-bottom: 0; }
+.skill-name { font-size: 0.84rem; color: var(--text-2); }
+.skill-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--border-2); flex-shrink: 0; }
+.skill-dot.filled { background: var(--accent); }
+.skill-dot.half { background: linear-gradient(90deg, var(--accent) 50%, var(--border-2) 50%); }
+
+/* ─ PROJECTS ─ */
+.proj-grid { display: grid; grid-template-columns: 5fr 4fr; gap: 1.35rem; }
+.proj-card {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); padding: 1.85rem;
+  transition: box-shadow var(--t), border-color var(--t);
+}
+.proj-card:hover { box-shadow: var(--shadow); border-color: var(--border-2); }
+.proj-card.featured { border-color: rgba(26,68,128,0.2); }
+.proj-type {
+  font-family: var(--font-mono); font-size: 0.67rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-faint); margin-bottom: 0.55rem;
+}
+.proj-name {
+  font-family: var(--font-display); font-size: 1.4rem;
+  font-weight: 400; color: var(--text);
+  letter-spacing: -0.01em; margin-bottom: 0.8rem;
+}
+.proj-desc {
+  font-size: 0.88rem; color: var(--text-muted);
+  line-height: 1.7; margin-bottom: 1.1rem;
+}
+.proj-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-bottom: 1.35rem; }
+.proj-tag {
+  padding: 0.2rem 0.6rem; border-radius: 4px;
+  background: var(--bg-2); border: 1px solid var(--border);
+  font-size: 0.7rem; color: var(--text-faint);
+  font-family: var(--font-mono);
+}
+.proj-link {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  font-size: 0.82rem; font-weight: 500; color: var(--accent);
+  text-decoration: none; transition: gap var(--t);
+}
+.proj-link:hover { gap: 0.55rem; }
+
+/* ─ WORKFLOW ─ */
+#workflow { background: var(--bg-2); }
+.workflow-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; }
+.wf-step {
+  padding: 1.6rem 1.5rem;
+  border-right: 1px solid var(--border);
+  position: relative;
+}
+.wf-step:last-child { border-right: none; }
+.wf-num {
+  font-family: var(--font-mono); font-size: 0.62rem;
+  color: var(--text-faint); letter-spacing: 0.1em;
+  margin-bottom: 0.6rem;
+}
+.wf-title {
+  font-size: 0.9rem; font-weight: 600; color: var(--text);
+  margin-bottom: 0.5rem; line-height: 1.3;
+}
+.wf-desc {
+  font-size: 0.82rem; color: var(--text-muted);
+  line-height: 1.65;
+}
+.wf-border {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg); overflow: hidden;
+}
+.wf-head {
+  padding: 1.1rem 1.5rem;
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.wf-head-title {
+  font-family: var(--font-mono); font-size: 0.67rem;
+  letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ─ TOOLS GRID ─ */
+.tools-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.85rem; }
+.tool-item {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.1rem 1.25rem;
+  transition: all var(--t); text-align: center;
+}
+.tool-item:hover { border-color: rgba(26,68,128,0.25); transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.tool-icon { font-size: 1.25rem; margin-bottom: 0.4rem; }
+.tool-name { font-size: 0.79rem; color: var(--text-2); font-weight: 500; }
+.tool-cat { font-size: 0.67rem; color: var(--text-faint); margin-top: 0.12rem; font-family: var(--font-mono); }
+
+/* ─ CONTACT ─ */
+#contact { background: var(--bg-2); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+.contact-msg h3 {
+  font-family: var(--font-display); font-size: 1.55rem;
+  font-weight: 400; color: var(--text);
+  margin-bottom: 0.85rem; letter-spacing: -0.01em;
+}
+.contact-msg p {
+  font-size: 0.94rem; color: var(--text-muted);
+  line-height: 1.75; margin-bottom: 1.35rem;
+}
+.contact-links { display: flex; flex-direction: column; gap: 0.85rem; }
+.contact-item {
+  display: flex; align-items: center; gap: 1rem;
+  padding: 1rem 1.35rem;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius); text-decoration: none;
+  transition: all var(--t);
+}
+.contact-item:hover { border-color: rgba(26,68,128,0.25); transform: translateX(3px); box-shadow: var(--shadow-sm); }
+.ci-icon { font-size: 0.98rem; color: var(--accent); width: 20px; text-align: center; flex-shrink: 0; }
+.ci-body { flex: 1; }
+.ci-label { font-size: 0.67rem; color: var(--text-faint); font-family: var(--font-mono); letter-spacing: 0.08em; text-transform: uppercase; }
+.ci-val { font-size: 0.87rem; color: var(--text); margin-top: 0.12rem; }
+.ci-arrow { font-size: 0.72rem; color: var(--text-faint); transition: all var(--t); }
+.contact-item:hover .ci-arrow { color: var(--accent); transform: translateX(2px); }
+
+/* ─ FOOTER ─ */
+footer {
+  padding: 1.6rem 2rem; border-top: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: 100%; background: var(--bg);
+}
+.footer-copy { font-size: 0.74rem; color: var(--text-faint); font-family: var(--font-mono); }
+.footer-links { display: flex; gap: 1.5rem; list-style: none; }
+.footer-links a { font-size: 0.74rem; color: var(--text-faint); text-decoration: none; transition: color var(--t); }
+.footer-links a:hover { color: var(--accent); }
+
+/* ─ REVEAL ─ */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+.d1{transition-delay:0.05s} .d2{transition-delay:0.1s} .d3{transition-delay:0.15s} .d4{transition-delay:0.2s}
+
+/* ─ MOBILE ─ */
+@media(max-width:820px){
+  body { font-size: 16px; }
+  #hero { padding: 100px 0 72px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+  .hero-right { order: -1; }
+  .hero-name { font-size: clamp(2.8rem, 10vw, 3.6rem); }
+  .about-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+  .skills-grid { grid-template-columns: 1fr 1fr; }
+  .proj-grid { grid-template-columns: 1fr; }
+  .tools-grid { grid-template-columns: repeat(2, 1fr); }
+  .workflow-grid { grid-template-columns: 1fr; }
+  .wf-step { border-right: none; border-bottom: 1px solid var(--border); padding: 1.5rem; }
+  .wf-step:last-child { border-bottom: none; }
+  .contact-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .nav-links.open {
+    display: flex; flex-direction: column;
+    position: absolute; top: 58px; left: 0; right: 0;
+    background: var(--bg); border-bottom: 1px solid var(--border);
+    padding: 1rem 1.5rem; gap: 0.25rem;
+  }
+  section { padding: 64px 0; }
+  .exp-card { padding: 1.4rem 1.5rem; }
+  .exp-points li { font-size: 0.9rem; }
+  .about-text p { font-size: 1rem; }
+  .hero-summary { font-size: 1rem; }
+}
+@media(max-width:540px){
+  .skills-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1.5rem; }
+  .wrap { padding: 0 1.35rem; }
+  nav { padding: 0 1.35rem; }
+  .exp-card-top { flex-direction: column; gap: 0.5rem; }
+  .exp-right { text-align: left; }
+  .proj-card { padding: 1.5rem; }
+  .hero-name { font-size: clamp(2.6rem, 11vw, 3.2rem); }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-name">Govind Tamewar</a>
+  <ul class="nav-links" id="navlinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact" class="nav-hire">Hire Me</a></li>
+  </ul>
+  <div class="hamburger" id="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="hero-badge">SEO · Content · Publishing</div>
+        <h1 class="hero-name">Govind<br>Tamewar</h1>
+        <p class="hero-title">SEO &amp; Digital Publishing</p>
+        <p class="hero-location">📍 Pune / Maharashtra, India</p>
+        <p class="hero-summary">
+          I've worked on complete <strong>SEO publishing workflows</strong> — from keyword research and content briefs to publishing, indexing, and performance tracking. Hands-on experience in <strong>on-page SEO</strong>, WordPress content operations, and analytics, built through agency work and operating my own publishing platform.
+        </p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary" data-resume>↓ Download Resume</a>
+          <a href="https://www.linkedin.com/in/govind-tamewar-46421a289/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-num">18+</div>
+            <div class="hero-stat-label">months hands-on</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">800+</div>
+            <div class="hero-stat-label">articles published</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">4</div>
+            <div class="hero-stat-label">roles &amp; internships</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hc-head">
+            <div class="hc-avatar">G</div>
+            <div>
+              <div class="hc-name">Govind Tamewar</div>
+              <div class="hc-role">SEO &amp; Digital Publishing</div>
+            </div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon">✉</div>
+            <div>
+              <div class="hc-label">Email</div>
+              <div class="hc-val"><a href="mailto:govindtamewar@gmail.com">govindtamewar@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon">☏</div>
+            <div>
+              <div class="hc-label">Phone</div>
+              <div class="hc-val"><a href="tel:+919834646161">+91 98346 46161</a></div>
+            </div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon">in</div>
+            <div>
+              <div class="hc-label">LinkedIn</div>
+              <div class="hc-val"><a href="https://www.linkedin.com/in/govind-tamewar-46421a289/" target="_blank" rel="noopener">govind-tamewar</a></div>
+            </div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon">◎</div>
+            <div>
+              <div class="hc-label">Location</div>
+              <div class="hc-val">Pune, Maharashtra, India</div>
+            </div>
+          </div>
+          <div class="hc-row">
+            <div class="hc-icon">✓</div>
+            <div>
+              <div class="hc-label">Status</div>
+              <div class="hc-val" style="color:var(--green);font-weight:500;">Available for opportunities</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">About</p>
+      <h2 class="sec-title">Professional Summary</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal d1">
+        <p>I'm an SEO and digital publishing professional completing a <strong>BJMC (Journalism &amp; Mass Communication)</strong> at Chandigarh University. My practical experience spans SEO strategy, WordPress content operations, keyword research, on-page optimisation, and performance analytics — built through agency internship work and operating my own publishing platform.</p>
+        <p>Currently interning at <strong>Promozie Digital Solutions</strong> in Pune, where I work on client SEO strategies — keyword research, metadata optimisation, content audits, and performance tracking via Google Analytics, Search Console, and SEMrush.</p>
+        <p>Through <strong>civiclens.in</strong>, I built and managed a WordPress-based publishing platform focused on Indian policy and public affairs. My work included topic planning, Yoast SEO implementation, metadata optimisation, Search Console monitoring, and publishing workflows across 800+ articles.</p>
+        <p>I'm looking for roles in <strong>SEO, content operations, digital publishing, or content writing</strong> where I can contribute to organic growth and search-driven content systems.</p>
+      </div>
+      <div class="about-aside reveal d2">
+        <div class="aside-card">
+          <div class="aside-card-label">Core Competencies</div>
+          <div class="tag-wrap">
+            <span class="tag tag-blue">Keyword Research</span>
+            <span class="tag tag-blue">On-Page SEO</span>
+            <span class="tag tag-blue">Content Strategy</span>
+            <span class="tag tag-blue">SEO Writing</span>
+            <span class="tag tag-blue">Metadata Optimisation</span>
+            <span class="tag">WordPress</span>
+            <span class="tag">Google Search Console</span>
+            <span class="tag">SEMrush</span>
+            <span class="tag">Content Audits</span>
+            <span class="tag">SERP Analysis</span>
+          </div>
+        </div>
+        <div class="aside-card">
+          <div class="aside-card-label">Education</div>
+          <div style="font-size:0.9rem;font-weight:600;color:var(--text);margin-bottom:0.2rem;">B.A. Journalism &amp; Mass Communication</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Chandigarh University · 2023 – 2026</div>
+        </div>
+        <div class="aside-card">
+          <div class="aside-card-label">Achievement</div>
+          <div style="font-size:0.86rem;color:var(--text-2);line-height:1.6;">🏆 CU Projects Expo 2025 — Certificate of Achievement, Innovation Category</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Experience</p>
+      <h2 class="sec-title">Work History</h2>
+    </div>
+    <div class="exp-list">
+
+      <div class="exp-card reveal d1">
+        <div class="exp-card-top">
+          <div>
+            <div class="exp-company">Promozie Digital Solutions</div>
+            <div class="exp-role">Digital Marketing Intern</div>
+            <div class="exp-location">📍 Pune, Maharashtra</div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-period">Apr 2026 – Present</div>
+            <div class="exp-badge">● Current</div>
+          </div>
+        </div>
+        <ul class="exp-points">
+          <li>Developed and executed SEO strategies including keyword research, on-page optimisation, and metadata optimisation for client accounts</li>
+          <li>Optimised a real estate developer's website — restructured content, refined target keywords, and implemented basic technical SEO checks</li>
+          <li>Produced SEO-focused blog articles, website copy, and social media content aligned with client goals</li>
+          <li>Conducted competitor analysis and content audits using Google Search Console, Google Analytics, and SEMrush</li>
+        </ul>
+      </div>
+
+      <div class="exp-card reveal d2">
+        <div class="exp-card-top">
+          <div>
+            <div class="exp-company">civiclens.in</div>
+            <div class="exp-role">SEO Publishing Lead — civiclens.in</div>
+            <div class="exp-location">📍 Maharashtra, India</div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-period">Sep 2025 – Present</div>
+            <div class="exp-badge">● Current</div>
+          </div>
+        </div>
+        <ul class="exp-points">
+          <li>Built and operated a WordPress publishing platform with 800+ SEO-optimised articles across policy and public affairs verticals</li>
+          <li>Implemented Yoast SEO across all published content — focus keyphrases, metadata, schema, and readability scores</li>
+          <li>Managed content planning and topic prioritisation using keyword volume and difficulty data from SEMrush</li>
+          <li>Monitored Search Console for indexing issues, crawl errors, and impression/CTR trends; worked through visibility drops and indexing-related issues affecting search performance</li>
+        </ul>
+      </div>
+
+      <div class="exp-card reveal d3">
+        <div class="exp-card-top">
+          <div>
+            <div class="exp-company">Pehchaan – The Street School</div>
+            <div class="exp-role">Content Writer Intern</div>
+            <div class="exp-location">📍 Noida, India</div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-period">Jul – Oct 2025</div>
+          </div>
+        </div>
+        <ul class="exp-points">
+          <li>Researched and produced long-form content on social issues, education, and community development</li>
+          <li>Collaborated with editorial teams to align content with organisational tone, SEO guidelines, and publishing schedules</li>
+          <li>Maintained factual accuracy and editorial consistency across all published pieces</li>
+        </ul>
+      </div>
+
+      <div class="exp-card reveal d4">
+        <div class="exp-card-top">
+          <div>
+            <div class="exp-company">Malhar Foundation</div>
+            <div class="exp-role">Social Research Intern</div>
+            <div class="exp-location">📍 Latur, Maharashtra</div>
+          </div>
+          <div class="exp-right">
+            <div class="exp-period">Jun – Sep 2024</div>
+          </div>
+        </div>
+        <ul class="exp-points">
+          <li>Conducted field research and data collection for community welfare initiatives in rural Maharashtra</li>
+          <li>Contributed to impact reporting and documentation for social welfare programmes</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Skills</p>
+      <h2 class="sec-title">What I work with</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-group reveal d1">
+        <div class="skill-group-title">SEO</div>
+        <div class="skill-item"><span class="skill-name">Keyword Research</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">On-Page SEO</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Metadata Optimisation</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">SERP Analysis</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Content Audits</span><span class="skill-dot half"></span></div>
+        <div class="skill-item"><span class="skill-name">Technical SEO (basics)</span><span class="skill-dot"></span></div>
+      </div>
+      <div class="skill-group reveal d2">
+        <div class="skill-group-title">Tools &amp; Analytics</div>
+        <div class="skill-item"><span class="skill-name">WordPress</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Yoast SEO</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Google Search Console</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">SEMrush</span><span class="skill-dot half"></span></div>
+        <div class="skill-item"><span class="skill-name">Google Analytics</span><span class="skill-dot half"></span></div>
+        <div class="skill-item"><span class="skill-name">Google Tag Manager</span><span class="skill-dot"></span></div>
+      </div>
+      <div class="skill-group reveal d3">
+        <div class="skill-group-title">Content</div>
+        <div class="skill-item"><span class="skill-name">SEO Writing</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Blog &amp; Article Writing</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Content Strategy</span><span class="skill-dot half"></span></div>
+        <div class="skill-item"><span class="skill-name">Social Media Content</span><span class="skill-dot filled"></span></div>
+        <div class="skill-item"><span class="skill-name">Website Copywriting</span><span class="skill-dot half"></span></div>
+        <div class="skill-item"><span class="skill-name">Content Planning</span><span class="skill-dot filled"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Projects</p>
+      <h2 class="sec-title">Selected Work</h2>
+    </div>
+    <div class="proj-grid">
+      <div class="proj-card featured reveal d1">
+        <div class="proj-type">SEO Publishing Platform · Proof of Work</div>
+        <div class="proj-name">civiclens.in</div>
+        <p class="proj-desc">WordPress-based digital publishing platform covering Indian policy, geopolitics, and public affairs. Built and operated end-to-end — from CMS setup and content strategy to Yoast SEO implementation and Search Console monitoring.</p>
+        <p class="proj-desc" style="margin-bottom:0.85rem;">800+ SEO-optimised articles published. Most content decisions were driven by keyword research, topic prioritisation, and search intent analysis. Managed indexing workflows, metadata optimisation, and regular performance reviews using Search Console and SEMrush.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">WordPress</span>
+          <span class="proj-tag">Yoast SEO</span>
+          <span class="proj-tag">Search Console</span>
+          <span class="proj-tag">Content Strategy</span>
+          <span class="proj-tag">SEO Writing</span>
+          <span class="proj-tag">SEMrush</span>
+        </div>
+        <a href="https://civiclens.in" target="_blank" rel="noopener" class="proj-link">Visit site →</a>
+      </div>
+      <div class="proj-card reveal d2">
+        <div class="proj-type">Editorial Operations</div>
+        <div class="proj-name">Global Campus Hub</div>
+        <p class="proj-desc">Bilingual Hindi–English news bulletin at Chandigarh University. Served as rundown producer and copywriter — managed content coordination and real-time editorial changes under deadline pressure across multiple broadcast cycles.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">Content Coordination</span>
+          <span class="proj-tag">Bilingual Publishing</span>
+          <span class="proj-tag">Deadline Management</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKFLOW -->
+<section id="workflow">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Workflow</p>
+      <h2 class="sec-title">How I approach SEO publishing</h2>
+      <p class="sec-sub">Every piece of content should serve a clear search or audience need. Here's the process I use across planning, writing, and performance tracking.</p>
+    </div>
+    <div class="wf-border reveal">
+      <div class="wf-head">
+        <span class="wf-head-title">SEO Content Publishing Pipeline</span>
+        <span style="font-family:var(--font-mono);font-size:0.67rem;color:var(--text-faint);">5 stages</span>
+      </div>
+      <div class="workflow-grid">
+        <div class="wf-step">
+          <div class="wf-num">01</div>
+          <div class="wf-title">Topic Research</div>
+          <div class="wf-desc">Topics are validated using keyword and search data — checking volume, difficulty, and search intent before any writing begins.</div>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">02</div>
+          <div class="wf-title">Content Brief</div>
+          <div class="wf-desc">A structured brief is created covering the target keyword, search intent, content angle, headings outline, and metadata notes.</div>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">03</div>
+          <div class="wf-title">Writing &amp; SEO</div>
+          <div class="wf-desc">SEO considerations are included during the writing process itself — structure, keyword usage, readability, and internal linking.</div>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">04</div>
+          <div class="wf-title">Publishing</div>
+          <div class="wf-desc">Content is published in WordPress with Yoast SEO checks, metadata optimisation, sitemap management, and indexing confirmation.</div>
+        </div>
+        <div class="wf-step">
+          <div class="wf-num">05</div>
+          <div class="wf-title">Performance</div>
+          <div class="wf-desc">Post-publish tracking via Search Console and Analytics — monitoring impressions, CTR, indexing status, and crawl health.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Tools</p>
+      <h2 class="sec-title">Tech Stack</h2>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-item reveal d1">
+        <div class="tool-icon">🔍</div>
+        <div class="tool-name">SEMrush</div>
+        <div class="tool-cat">SEO Research</div>
+      </div>
+      <div class="tool-item reveal d1">
+        <div class="tool-icon">📊</div>
+        <div class="tool-name">Google Analytics</div>
+        <div class="tool-cat">Analytics</div>
+      </div>
+      <div class="tool-item reveal d2">
+        <div class="tool-icon">🔎</div>
+        <div class="tool-name">Search Console</div>
+        <div class="tool-cat">Indexing / SEO</div>
+      </div>
+      <div class="tool-item reveal d2">
+        <div class="tool-icon">⚡</div>
+        <div class="tool-name">Yoast SEO</div>
+        <div class="tool-cat">On-Page SEO</div>
+      </div>
+      <div class="tool-item reveal d3">
+        <div class="tool-icon">🌐</div>
+        <div class="tool-name">WordPress</div>
+        <div class="tool-cat">CMS</div>
+      </div>
+      <div class="tool-item reveal d3">
+        <div class="tool-icon">🏷</div>
+        <div class="tool-name">Google Tag Manager</div>
+        <div class="tool-cat">Tracking (basics)</div>
+      </div>
+      <div class="tool-item reveal d4">
+        <div class="tool-icon">🎨</div>
+        <div class="tool-name">Canva</div>
+        <div class="tool-cat">Design</div>
+      </div>
+      <div class="tool-item reveal d4">
+        <div class="tool-icon">🎬</div>
+        <div class="tool-name">Adobe Premiere</div>
+        <div class="tool-cat">Video (basics)</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-msg reveal">
+        <p class="sec-label">Contact</p>
+        <h3>Open to SEO and digital publishing roles</h3>
+        <p>Available for full-time positions, internships, and freelance projects in SEO, content writing, digital publishing, and content operations. If the work involves building or improving a search-driven content system, I'm interested.</p>
+        <p>Based in Maharashtra, India. Open to remote work.</p>
+        <a href="#" class="btn btn-primary" data-resume>↓ Download Resume</a>
+      </div>
+      <div class="contact-links reveal d2">
+        <a href="mailto:govindtamewar@gmail.com" class="contact-item">
+          <div class="ci-icon">✉</div>
+          <div class="ci-body">
+            <div class="ci-label">Email</div>
+            <div class="ci-val">govindtamewar@gmail.com</div>
+          </div>
+          <div class="ci-arrow">→</div>
+        </a>
+        <a href="tel:+919834646161" class="contact-item">
+          <div class="ci-icon">☏</div>
+          <div class="ci-body">
+            <div class="ci-label">Phone</div>
+            <div class="ci-val">+91 98346 46161</div>
+          </div>
+          <div class="ci-arrow">→</div>
+        </a>
+        <a href="https://www.linkedin.com/in/govind-tamewar-46421a289/" target="_blank" rel="noopener" class="contact-item">
+          <div class="ci-icon">in</div>
+          <div class="ci-body">
+            <div class="ci-label">LinkedIn</div>
+            <div class="ci-val">linkedin.com/in/govind-tamewar</div>
+          </div>
+          <div class="ci-arrow">→</div>
+        </a>
+        <a href="https://civiclens.in" target="_blank" rel="noopener" class="contact-item">
+          <div class="ci-icon">◎</div>
+          <div class="ci-body">
+            <div class="ci-label">Portfolio Site</div>
+            <div class="ci-val">civiclens.in</div>
+          </div>
+          <div class="ci-arrow">→</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2026 Govind Tamewar</span>
+  <ul class="footer-links">
+    <li><a href="https://civiclens.in" target="_blank">civiclens.in</a></li>
+    <li><a href="https://www.linkedin.com/in/govind-tamewar-46421a289/" target="_blank">LinkedIn</a></li>
+    <li><a href="mailto:govindtamewar@gmail.com">Email</a></li>
+  </ul>
+</footer>
+
+<script>
+// Hamburger
+document.getElementById('ham').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+
+// Scroll reveal
+const ro = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } });
+},{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+// Resume download - embedded
+const _R = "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";
+function _dl(e){ if(e)e.preventDefault();
+  try{
+    const b=Uint8Array.from(atob(_R),c=>c.charCodeAt(0));
+    const u=URL.createObjectURL(new Blob([b],{type:"application/vnd.openxmlformats-officedocument.wordprocessingml.document"}));
+    const a=Object.assign(document.createElement("a"),{href:u,download:"Govind_Tamewar_Resume.docx"});
+    a.click(); setTimeout(()=>URL.revokeObjectURL(u),1000);
+  }catch(err){console.error(err);}
+}
+document.querySelectorAll("[data-resume]").forEach(el=>el.addEventListener("click",_dl));
+</script>
+</body>
+</html>
